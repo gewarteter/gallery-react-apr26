@@ -1,0 +1,37 @@
+.gallery {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 20px 0 40px 0;
+  color: var(--title-color);
+}
+
+.cards-container{
+  min-height: 612px;
+}
+
+@media (max-width: 1240px) {
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .gallery {
+    gap: 24px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .cards-container{
+    min-height: 768px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery {
+    gap: 20px;
+    grid-template-columns: 1fr;
+  }
+  .cards-container{
+    min-height: 0px;
+  }
+}

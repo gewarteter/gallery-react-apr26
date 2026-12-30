@@ -1,0 +1,58 @@
+.filter__btn {
+  background-color: var(--btn_bg-color);
+  padding: 6px 8px;
+  border-radius: 4px;
+  color: var(--title-color);
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.filter__btn svg {
+  width: 16px;
+  height: 13px;
+  pointer-events: none;
+}
+
+.filter__btn:hover {
+  color: var(--white-hover);
+  background-color: var(--filter_hover-color);
+}
+
+.filter__btn.active {
+  color: var(--white-hover);
+  background-color: var(--filter_hover-color);
+}
+
+.filter__btns-btn {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: underline;
+  color: var(--secondary-color);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 4px 8px;
+}
+
+.filter__btns-btn:hover {
+  opacity: 0.7;
+}
+
+.filter__btns-btn.clear {
+  color: var(--placeholder-color);
+}
+
+.filter__btns-btn.clear:hover {
+  color: var(--secondary-color);
+}
+
+.filter__btns-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

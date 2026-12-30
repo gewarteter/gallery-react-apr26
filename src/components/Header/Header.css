@@ -1,0 +1,58 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--bg-color);
+  transition: background-color 0.3s ease;
+}
+
+.header__container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 20px 100px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 80px;
+}
+
+.header__theme-btn {
+  background-color: var(--btn_bg-color);
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--title-color);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.header__theme-btn svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+  fill: currentColor;
+}
+
+.header__theme-btn:hover {
+  color: var(--white-hover);
+}
+
+@media (max-width: 768px) {
+  .header__container {
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 320px) {
+  .header__container {
+    padding: 12px 20px;
+    min-height: 64px;
+  }
+  
+  .header__theme-btn {
+    padding: 10px;
+  }
+}

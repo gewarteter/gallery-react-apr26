@@ -1,0 +1,121 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img,
+picture {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+textarea {
+  font-size: 100%;
+}
+
+button {
+  cursor: pointer;
+  background-color: inherit;
+  border: none;
+}
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button,
+select {
+  -webkit-appearance: none;
+}
+
+:root {
+  --bg-color: #121212;
+  --accent-color: #ab8956;
+  --secondary-color: #dedede;
+  --title-color: #dedede;
+  --placeholder-color: #575757;
+  --border-color: #121212;
+  --btn_bg-color: #1a1818;
+  --pag_hover-color: #1a1818;
+  --btn_hover-color: #ffffff;
+  --filter_hover-color: rgba(205, 205, 205, 0.051);
+  --input_bg-color: #1A1818;
+
+
+    --paragraph-big-medium: 500 16px 'Inter';
+    --paragraph-big-light: 300 16px 'Inter';
+    --paragraph-base: 300 14px 'Inter';
+    --paragraph-small: 300 12px 'Inter';
+    --caption: 700 12px 'Inter';
+    --caption-small: 700 8px 'Inter';
+}
+
+[data-theme="light"] {
+  --bg-color: #ffffff;
+  --accent-color: #9b4b4b;
+  --secondary-color: #575757;
+  --title-color: #121212;
+  --placeholder-color: #9c9c9c;
+  --border-color: #dedede;
+  --btn_bg-color: #fcfcfc;
+  --pag_hover-color: #1212120d;
+  --btn_hover-color: #121212;
+  --filter_hover-color: #1212120d;
+  --input_bg-color: #ffffff;
+}
+
+@font-face {
+  font-family: "Cormorant SC";
+  src: url(../public/fonts/CormorantSC-Medium.ttf);
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Inter";
+  src: url(../public/fonts/Inter-Bold.ttf);
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Inter";
+  src: url(../public/fonts/Inter-Medium.ttf);
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Inter";
+  src: url(../public/fonts/Inter-Light.ttf);
+  font-weight: 300;
+  font-style: normal;
+}
+
+h1{
+    font-family: 'Cormorant SC';
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+h2{
+    font-family: 'Cormonant SC';
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
